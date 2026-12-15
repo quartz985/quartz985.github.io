@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>柔术大战_巴西柔术实战格斗_柔术大战赛事与训练</title>
+<meta name="description" content="柔术大战聚焦巴西柔术实战格斗，提供柔术大战赛事资讯、技巧训练、装备评测与场馆指南，带你走进地面缠斗的世界。">
+<meta name="keywords" content="柔术大战,巴西柔术,柔术实战,柔术格斗">
+<link rel="canonical" href="https://www.roushudazhan.example/">
+<meta property="og:title" content="柔术大战_巴西柔术实战格斗_柔术大战赛事与训练">
+<meta property="og:description" content="柔术大战聚焦巴西柔术实战格斗，提供赛事资讯、技巧训练、装备评测与场馆指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand-900:#12263f;
+  --brand-700:#1c3f6e;
+  --brand-500:#2b6cb0;
+  --accent-500:#e0533d;
+  --accent-700:#b83a26;
+  --gold-500:#d69e2e;
+  --ink:#16202b;
+  --ink-soft:#4a5a6a;
+  --line:#d7dfe8;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,38,63,.09);
+  --shadow-hover:0 12px 30px rgba(18,38,63,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-700);text-decoration:none}
+a:hover{color:var(--accent-700);text-decoration:underline}
+ul{padding-left:1.2em}
+.container{width:min(var(--maxw),92%);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-900);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.28rem;color:var(--brand-900);letter-spacing:.03em}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-700),var(--brand-500));
+  color:#fff;font-size:1rem;font-weight:900;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:.14em}
+nav.main-nav{flex:1 1 100%;order:3}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:.2rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .75rem;border-radius:9px;font-weight:600;color:var(--ink);
+  font-size:.93rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-700);color:#fff;text-decoration:none}
+.nav-toggle{
+  display:none;align-items:center;gap:.4rem;background:var(--brand-900);color:#fff;border:0;
+  border-radius:10px;padding:.55rem .9rem;font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--gold-500);outline-offset:2px}
+.nav-toggle .bars{width:16px;height:2px;background:#fff;position:relative}
+.nav-toggle .bars::before,.nav-toggle .bars::after{content:"";position:absolute;left:0;width:16px;height:2px;background:#fff}
+.nav-toggle .bars::before{top:-5px}
+.nav-toggle .bars::after{top:5px}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(18,38,63,.94) 0%,rgba(28,63,110,.78) 58%,rgba(184,58,38,.62) 100%),
+    url("https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:2.4rem;align-items:center;padding:4.2rem 0}
+.hero h1{font-size:clamp(1.9rem,4.3vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 span{color:#ffb4a2}
+.hero p.lead{font-size:1.03rem;color:#e2ecf6;margin:0 0 1.5rem;max-width:56ch}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.7rem}
+.tag-chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.28rem .8rem;border-radius:999px;font-size:.82rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:11px;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.btn:focus-visible{outline:3px solid var(--gold-500);outline-offset:2px}
+.btn-primary{background:var(--accent-500);color:#fff}
+.btn-primary:hover{background:var(--accent-700);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:#fff;color:var(--brand-900)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:1.4rem 1.5rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.02rem;margin:0 0 .9rem;color:#ffd9cf;letter-spacing:.06em}
+.hero-card ol{margin:0;padding-left:1.15em;color:#e8f1f9;font-size:.92rem}
+.hero-card li{margin-bottom:.45rem}
+
+/* Stats strip */
+.stats-strip{background:var(--brand-900);color:#dfe9f5}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.5rem 0;text-align:center}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:#fff;line-height:1.2}
+.stat span{font-size:.82rem;color:#9fb6cf}
+
+/* Sections */
+section{padding:3.4rem 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent-700);font-weight:800;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.35rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0}
+.alt-bg{background:#eaf0f7}
+
+/* Card grids */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9cade}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#c9d6e3}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.06rem;margin:0;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.meta{font-size:.78rem;color:var(--brand-500);font-weight:700;letter-spacing:.05em}
+.pill-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.4rem}
+.pill{
+  background:#e8f0f9;color:var(--brand-700);border:1px solid #c5d8ec;border-radius:999px;
+  padding:.15rem .7rem;font-size:.76rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.pill:hover{background:var(--brand-700);color:#fff}
+.pill.active{background:var(--brand-700);color:#fff;border-color:var(--brand-700)}
+
+/* Filter / search */
+.filter-bar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:11px;padding:.45rem .8rem;flex:1 1 240px;max-width:360px}
+.search-box input{border:0;outline:0;font:inherit;flex:1;background:transparent;color:var(--ink);padding:.2rem}
+.search-box input:focus{outline:none}
+.search-box:focus-within{border-color:var(--brand-500);box-shadow:0 0 0 3px rgba(43,108,176,.16)}
+.search-box svg{flex:0 0 auto;color:var(--ink-soft)}
+.filter-hint{font-size:.82rem;color:var(--ink-soft)}
+.empty-state{padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Actions */
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px solid #edf1f6}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;background:#f2f6fa;border:1px solid #dde6ef;
+  border-radius:9px;padding:.35rem .7rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;font-weight:600;transition:.18s;
+}
+.act:hover{background:#e6eef7;color:var(--brand-700);border-color:#bcd2e8}
+.act:focus-visible{outline:3px solid var(--brand-500);outline-offset:2px}
+.act.liked{background:#fdece8;border-color:#f3bcae;color:var(--accent-700)}
+.act.saved{background:#eaf7ef;border-color:#b5e0c6;color:#1f7a4d}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;align-items:center}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.split h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:0 0 .8rem}
+.split p{color:var(--ink-soft)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
+.checklist li{padding-left:1.7rem;position:relative;font-size:.94rem}
+.checklist li::before{
+  content:"✔";position:absolute;left:0;top:0;color:var(--accent-500);font-weight:900;font-size:.9rem;
+}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid #c8d7e6;padding-left:1.4rem;display:grid;gap:1.5rem}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.83rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent-500);box-shadow:0 0 0 4px #fdece8;
+}
+.timeline time{display:block;font-size:.8rem;font-weight:800;color:var(--brand-500);letter-spacing:.06em}
+.timeline h3{margin:.2rem 0 .3rem;font-size:1.02rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:700;list-style:none;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;transition:background .2s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--accent-500);font-weight:700;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq summary:hover{background:#f2f7fc}
+.faq summary:focus-visible{outline:3px solid var(--brand-500);outline-offset:-3px}
+.faq .faq-body{padding:0 1.1rem 1.1rem;color:var(--ink-soft);font-size:.92rem}
+
+/* Prose block */
+.prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.8rem;box-shadow:var(--shadow)}
+.prose h3{margin-top:1.5rem;font-size:1.08rem}
+.prose h3:first-child{margin-top:0}
+.prose p{margin:.5rem 0}
+.prose blockquote{
+  margin:1.1rem 0;padding:.9rem 1.2rem;border-left:4px solid var(--accent-500);
+  background:#fdf4f1;border-radius:0 10px 10px 0;color:var(--brand-900);font-style:normal;
+}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-900),var(--brand-700) 70%,var(--accent-700));
+  color:#fff;border-radius:18px;padding:2.2rem;display:grid;gap:1rem;
+  grid-template-columns:minmax(0,1fr) auto;align-items:center;
+}
+.cta-band h2{margin:0;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.cta-band p{margin:.4rem 0 0;color:#d5e3f2;font-size:.94rem}
+.cta-band .btn{background:#fff;color:var(--brand-900)}
+.cta-band .btn:hover{background:#ffd9cf;color:var(--brand-900)}
+
+/* Footer */
+.site-footer{background:var(--brand-900);color:#b9cbe0;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.05em}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.site-footer a{color:#b9cbe0;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-about p{font-size:.9rem;margin-top:.6rem;max-width:36ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast + back to top */
+.toast-wrap{position:fixed;left:50%;bottom:1.6rem;transform:translateX(-50%);z-index:90;display:grid;gap:.5rem;pointer-events:none}
+.toast{
+  background:var(--brand-900);color:#fff;padding:.65rem 1.15rem;border-radius:10px;font-size:.88rem;
+  box-shadow:0 8px 24px rgba(0,0,0,.28);opacity:0;transform:translateY(10px);transition:.28s;
+}
+.toast.show{opacity:1;transform:translateY(0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:80;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand-700);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(18,38,63,.35);opacity:0;visibility:hidden;transition:.25s;
+}
+.back-top.show{opacity:1;visibility:visible}
+.back-top:hover{background:var(--accent-500)}
+.back-top:focus-visible{outline:3px solid var(--gold-500);outline-offset:2px}
+
+/* Responsive */
+@media (min-width:768px){
+  nav.main-nav{flex:1 1 auto;order:2;display:flex;justify-content:flex-end}
+  .nav-toggle{display:none}
+}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:767px){
+  .nav-toggle{display:inline-flex;order:3}
+  nav.main-nav{display:none;order:4;flex:1 1 100%;border-top:1px solid var(--line);padding-top:.6rem}
+  nav.main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.6rem .8rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.9rem}
+  .grid-3,.grid-2,.split,.footer-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr;padding:1.6rem}
+  section{padding:2.4rem 0}
+  .prose{padding:1.2rem 1.1rem}
+}
+@media (max-width:420px){
+  .stats-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="柔术大战 首页">
+      <span class="logo-mark" aria-hidden="true">柔</span>
+      <span>柔术大战<small>ROUSHU DAZHAN</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      <span class="bars" aria-hidden="true"></span>菜单
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于柔术大战</a></li>
+        <li><a href="#events">赛事资讯</a></li>
+        <li><a href="#skills">技术训练</a></li>
+        <li><a href="#gear">装备评测</a></li>
+        <li><a href="#venues">场馆指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <div class="hero-tags">
+          <span class="tag-chip">巴西柔术</span>
+          <span class="tag-chip">地面缠斗</span>
+          <span class="tag-chip">实战对抗</span>
+          <span class="tag-chip">道服与无道服</span>
+        </div>
+        <h1>走进<span>柔术大战</span>：地面缠斗的规则、技战术与进阶路径</h1>
+        <p class="lead">
+          柔术大战是一场围绕巴西柔术实战展开的长期观察项目。我们把赛事、训练、装备与场馆放在同一张地图上，
+          用可验证的比赛逻辑拆解每一次抱摔后的位置争夺，帮助普通学员看懂柔术大战的胜负手，也帮助教练设计更贴近实战的课程。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#events">查看赛事资讯</a>
+          <a class="btn btn-ghost" href="#skills">进入技术训练</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="柔术大战 内容导航">
+        <h2>本期专题 · 三重焦点</h2>
+        <ol>
+          <li>首届城市柔术大战积分赛的开放式量级设置与判罚要点</li>
+          <li>从封闭防守到背控过渡：三段式过腿的拆解训练法</li>
+          <li>道服面料克重、护齿与耳护的选择逻辑与实测反馈</li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
+  <div class="stats-strip" aria-label="平台数据概览">
+    <div class="container stats-grid">
+      <div class="stat"><b>128</b><span>已收录柔术大战专题报道</span></div>
+      <div class="stat"><b>36</b><span>合作训练场馆与俱乐部</span></div>
+      <div class="stat"><b>9</b><span>覆盖城市的实战赛事</span></div>
+      <div class="stat"><b>4.8</b><span>读者对技术拆解评分</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">About</span>
+        <h2>柔术大战是什么：一门以位置为核心的地面格斗系统</h2>
+        <p>理解柔术大战，先要理解巴西柔术的底层逻辑——不靠力量对抗力量，而是通过位置控制压缩对手的活动空间，最终完成降服或占据优势判定。</p>
+      </div>
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=900&q=70" alt="柔术大战训练场上两位学员进行地面位置争夺与过腿练习" width="900" height="600" loading="lazy">
+        </div>
+        <div>
+          <h3>位置优先，降服其次</h3>
+          <p>
+            在柔术大战的教学框架里，一次对抗会被拆成四个连续阶段：站立接触、摔倒或拉抱、地面位置争夺、降服终结。
+            许多初学者急于寻找锁技，却忽略了侧压、骑乘与背后控制这三个稳定位置才是得分与降服的基础。
+            因此本栏目在每一篇技术文章中，都会先说明“从哪里开始、目标是哪个位置、失败后如何回到中立位”。
+          </p>
+          <ul class="checklist">
+            <li>以位置控制为第一评分维度，避免盲目追求花哨降服</li>
+            <li>区分道服与无道服场景，握把与摩擦条件完全不同</li>
+            <li>强调呼吸节奏与步法，减少因体能透支造成的技术变形</li>
+            <li>训练日志可量化记录，阶段性复盘位置成功率</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="events" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Events</span>
+        <h2>柔术大战赛事资讯与深度点评</h2>
+        <p>按主题筛选或搜索关键词，查看柔术大战系列赛事的最新动态、赛制解读与赛场点评。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+          <input type="search" id="eventSearch" placeholder="搜索赛事、量级或选手" aria-label="搜索赛事资讯">
+        </div>
+        <div class="pill-row" id="eventFilters" role="group" aria-label="按主题筛选赛事">
+          <button class="pill active" data-cat="all" type="button">全部</button>
+          <button class="pill" data-cat="积分赛" type="button">积分赛</button>
+          <button class="pill" data-cat="无道服" type="button">无道服</button>
+          <button class="pill" data-cat="裁判" type="button">裁判视角</button>
+          <button class="pill" data-cat="青少年" type="button">青少年</button>
+        </div>
+        <span class="filter-hint" id="eventHint" aria-live="polite"></span>
+      </div>
+
+      <div class="grid grid-3" id="eventGrid">
+
+        <article class="card" data-cat="积分赛" data-text="城市柔术大战积分赛 开放式量级 赛制 判罚">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=70" alt="城市柔术大战积分赛赛场上两名选手进入地面缠斗" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="meta">积分赛 · 12月1日</span>
+            <h3>城市柔术大战积分赛开放量级，赛制强调位置得分</h3>
+            <p>本届积分赛取消部分固定量级壁垒，改为“体重区间 + 技术等级”双维度分组，重点考察选手在侧压与背后控制下的稳定性。裁判组同时公布了新的时间管理规则。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="like-count">128</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="无道服" data-text="无道服 柔术大战 摩擦 握把 高位后撤步">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?auto=format&fit=crop&w=800&q=70" alt="无道服柔术大战对抗中选手进行抓抱与摔法转换" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="meta">无道服 · 11月26日</span>
+            <h3>无道服柔术大战为何更依赖速度与摔法衔接</h3>
+            <p>缺少道服握把后，控制点转向颈部、腋下与腰部。本文对比了同一组选手在道服与无道服条件下的过腿成功率，并给出三种过渡步法的训练建议。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="like-count">94</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="裁判" data-text="裁判 判罚 优势分 柔术大战 记分规则">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1615117972428-28de67cda58e?auto=format&fit=crop&w=800&q=70" alt="柔术大战裁判在记分台记录优势分与犯规情况" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="meta">裁判视角 · 11月20日</span>
+            <h3>读懂柔术大战记分表：优势分与犯规判罚的常见争议</h3>
+            <p>优势分并非“感觉占优”的模糊印象，而是由四次有效控位尝试构成的可量化指标。我们复盘了三场争议对局，解释裁判如何在终场前判断主导方。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="like-count">156</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="青少年" data-text="青少年 柔术大战 安全 护具 分级训练">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=800&q=70" alt="青少年学员在柔术大战训练课上进行安全护具佩戴与技术练习" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="meta">青少年 · 11月14日</span>
+            <h3>青少年柔术大战赛道的分级思路与安全边界</h3>
+            <p>青少年组将降服技范围限定在安全的关节控制与颈侧压迫，禁止剪刀式锁腿。教练需要根据骨骼发育阶段调整陪练强度，避免过早追求胜负压力。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="like-count">73</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="积分赛" data-text="积分赛 柔术大战 城市联赛 海选 流程">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=70" alt="柔术大战积分赛海选现场选手检录与称重流程" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="meta">积分赛 · 11月8日</span>
+            <h3>柔术大战城市联赛海选流程全记录</h3>
+            <p>从线上报名、体检备案到现场称重与护具检查，海选环节的每一个细节都会影响比赛体验。本文整理了完整时间线，帮助首次参赛者减少临场慌乱。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="like-count">61</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="无道服" data-text="无道服 夜战 柔术大战 节奏 体能与恢复">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=800&q=70" alt="夜间柔术大战训练课学员进行高强度对抗与恢复训练" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="meta">无道服 · 11月2日</span>
+            <h3>无道服夜战模式：高节奏对抗下的体能分配</h3>
+            <p>短回合、高频次的无道服对抗更考验心肺与恢复能力。我们记录了一节90分钟训练课的强度曲线，并提出“主动降速”作为延长技术输出时长的手段。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="like-count">88</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-state" id="eventEmpty" hidden>没有找到匹配的柔术大战赛事内容，请更换关键词或切换筛选条件。</div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Technique</span>
+        <h2>柔术大战技术训练：三段式过腿与背控过渡</h2>
+        <p>技术训练不是动作堆叠，而是把动作放进可重复的情境里。以下拆解以“封闭防守位”为起点，目标依次为破防守、过腿、进入侧压或背后控制。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70" alt="柔术大战技术课上教练演示封闭防守破位与过腿动作" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="meta">第一段 · 破位</span>
+            <h3>站姿与重心前置：让对手的夹腿失去支点</h3>
+            <p>
+              面对封闭防守时，先建立一条腿在对手髌骨外侧的支撑点，再将重心前移到髋部中线。
+              关键不在用力撕开脚踝，而在于让对手的夹腿无法形成上下交叉的锁紧结构。
+              训练时可用慢速双人配合，反复体会“先控制骨盆、再打开脚踝”的顺序。
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="学员在柔术大战训练中进行侧压控制与身体重心维持练习" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="meta">第二段 · 过腿</span>
+            <h3>膝切与压迫：过腿后的第一秒决定位置稳定</h3>
+            <p>
+              过腿成功并不等于获得侧压。膝盖切入后需要立刻将髋部下沉、肩线贴近对手躯干，
+              同时控制远侧手臂与髋部两条通道，防止对手以虾行回到半防守。
+              这个阶段的常见错误是“过腿即放松”，应在训练中设置三秒稳定计时。
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=70" alt="柔术大战学员练习从侧压向背后控制过渡的地面动作" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="meta">第三段 · 背控</span>
+            <h3>从侧压到背后控制：钩腿与肩带控制同步进行</h3>
+            <p>
+              当对手向侧方转体时，及时插入第一只脚跟钩，形成单钩控制后再补第二钩。
+              上半身以胸部框架控制肩带，避免把手直接伸入对手颈前造成被反抓。
+              背后控制是柔术大战中最稳定的得分位置，也是降服成功率最高的区域之一。
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=800&q=70" alt="柔术大战课程中的对抗实战回合与教练现场指导" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="meta">对抗 · 回合化</span>
+            <h3>条件对抗：限定目标，让技术真正进入实战</h3>
+            <p>
+              技术课与实战之间需要一个过渡层。条件对抗把每回合限制为一个明确目标，
+              例如“只允许从半防守站起来”或“只用在背后控制下完成逃脱”。
+              这种设计能显著降低初学者的决策负担，也是本栏目推荐的柔术大战训练组织方式。
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="gear">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Gear</span>
+        <h2>柔术大战装备评测：道服、护具与训练恢复</h2>
+        <p>装备不决定技术上限，但会明显影响训练体验与安全边界。以下评测基于连续多周的实际穿着与对抗记录。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1564859228273-274232fdb516?auto=format&fit=crop&w=800&q=70" alt="柔术大战道服评测中展示的厚实棉质上衣与加固领口" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="meta">道服</span>
+            <h3>克重与版型：550gsm 与 420gsm 的选择</h3>
+            <p>厚克重道服抗拉扯、耐抓握，但透气性较弱；420gsm 版型在夏季或高强度回合中更轻便，适合以速度型打法为主的练习者。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=70" alt="柔术大战护具评测使用的护齿、耳护与唇齿保护装备" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="meta">护具</span>
+            <h3>耳护与护齿：容易被低估的安全配置</h3>
+            <p>频繁的大头摔与边线缠斗会增加耳廓摩擦风险，定制耳护能降低血肿概率；护齿则建议选择可塑形材质，提升贴合与呼吸舒适度。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="柔术大战训练后拉伸恢复与泡沫轴放松场景" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="meta">恢复</span>
+            <h3>训练后拉伸与泡沫轴：降低肩颈与髋部僵硬</h3>
+            <p>柔术大战涉及大量肩带控制与髋部转动，训练后十分钟的靶向拉伸可明显改善次日活动度，减少因僵硬造成的代偿动作。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="venues">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Venues</span>
+        <h2>柔术大战场馆指南与训练社群</h2>
+        <p>选择场馆时，地段并不是唯一变量。垫面质量、课程结构、陪练风格与教练资质共同决定你能否长期坚持。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>看垫面，也看课程表</h3>
+          <p>
+            一张合格的柔术大战训练垫应当具备足够厚度与拼接稳定性，边角不卷起、密度均匀，
+            在高频对抗下落点冲击明显更小。课程表则决定了训练节奏：以技术拆解为主的课程适合打基础，
+            以条件对抗和开放实战为主的课程更适合检验位置成功率。
+          </p>
+          <p>
+            建议新学员先从每周两次的基础课开始，配合一节无道服课程，观察三个月内自己对侧压逃脱与防守反击的掌握情况，
+            再考虑是否增加实战回合数量。稳定的陪练伙伴比偶尔的高强度对抗更有助于技术成长。
+          </p>
+        </div>
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&w=900&q=70" alt="柔术大战合作场馆的整片训练垫与学员集体热身场景" width="900" height="600" loading="lazy">
+        </div>
+      </div>
+
+      <ul class="timeline" style="margin-top:2.2rem">
+        <li>
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>冬季柔术大战城市巡回训练营开幕</h3>
+          <p>为期六周的地面缠斗强化营在九个城市同步启动，课程包含位置控制模块、条件对抗与恢复训练。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>柔术大战裁判培训营发布新版判罚手册</h3>
+          <p>手册细化了优势分判定与犯规累计流程，新增终场前十秒的判定说明，并配套三场录像复盘示例。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-27">2026年10月27日</time>
+          <h3>无道服专题月：摔法与地面衔接公开课</h3>
+          <p>面向道服与无道服练习者的公开课，重点讲解抱摔后的倒地保护与快速建立背后控制的路径。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="alt-bg">
+    <div class="container">
+      <div class="prose">
+        <h3>如何安排一周的柔术大战训练节奏</h3>
+        <p>
+          对于每周可投入三个训练时段的练习者，一个相对均衡的安排是：一次技术课、一次条件对抗课、一次综合实战课。
+          技术课负责建立动作记忆，条件对抗课负责把动作放进有限情境中检验，综合实战课则用于发现新的技术缺口。
+          训练日志只需记录三项数据：位置进入成功率、被过腿次数、降服尝试次数，就能在四周后看到清晰的成长曲线。
+        </p>
+        <blockquote>
+          柔术大战真正的门槛不是力量与柔韧性，而是在劣势位置中保持冷静、按顺序执行逃脱流程的能力。
+        </blockquote>
+        <h3>常见训练误区与修正方向</h3>
+        <p>
+          第一类误区是过早追求降服动作，忽略位置稳定性，结果在尝试锁技时被反过腿。
+          第二类误区是只练进攻不练逃脱，导致在车轮战中被压制后无法回到中立位。
+          第三类误区是把力量当作技术替代品，短期内看似有效，长期反而阻碍动作细节的形成。
+          修正方向很直接：把每次对抗的目标限定在一个位置上，成功就立即结束回合，失败则复盘回到该位置的入口。
+        </p>
+        <p>
+          此外，柔术大战的规则体系强调流畅与顺序，因此训练中应减少无效的长时间僵持。
+          当双方无法推进位置时，主动回到中立位重新开始，往往比消耗体力更接近真实比赛的节奏。
+          对青少年与初学阶段的练习者，应优先选择关节控制类技术，避免在体能下降时进行高风险的腿部锁技对抗。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>柔术大战常见问题</h2>
+        <p>点击问题展开答案，了解入门门槛、训练频率与安全注意事项。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>柔术大战零基础可以参加吗？</summary>
+          <div class="faq-body">可以。零基础学员应先从位置认知与基础逃脱开始，通常在前四周专注于侧压逃脱、半防守恢复与基本步法，暂不参与高强度的开放实战。</div>
+        </details>
+        <details>
+          <summary>道服与无道服训练需要同时进行吗？</summary>
+          <div class="faq-body">建议同时进行。道服训练能帮助你更清晰地理解握把控制与摩擦带来的技术差异，无道服则强化速度、摔法衔接与身体控制，两者互补而非替代。</div>
+        </details>
+        <details>
+          <summary>柔术大战比赛中，优势分是怎么计算的？</summary>
+          <div class="faq-body">优势分是对有效控位尝试的量化记录，通常累计四次有效尝试构成一分，并用于同分情况下的优劣判定。具体执行以当届赛事公布的裁判手册为准。</div>
+        </details>
+        <details>
+          <summary>训练中如何降低受伤风险？</summary>
+          <div class="faq-body">保持可控的对抗强度、在体能下降前结束高风险回合、充分热身并佩戴必要护具是关键。出现关节不适时应立即停止，并与教练沟通动作调整方案。</div>
+        </details>
+        <details>
+          <summary>每周训练多少次比较合适？</summary>
+          <div class="faq-body">初期建议每周两到三次，包含一次技术课与一次条件对抗。随着位置控制能力提升，再逐步增加开放实战回合，避免连续高强度训练造成恢复不足。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>加入柔术大战训练社群</h2>
+          <p>订阅每周技术简报，获取赛事日程、位置控制训练计划与装备折扣信息。</p>
+        </div>
+        <button class="btn" type="button" id="subscribeBtn">立即订阅简报</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>柔术大战</h4>
+        <p>聚焦巴西柔术实战格斗的内容平台，记录赛事、共研技术、评测装备，与训练者一起理解地面缠斗的秩序与美感。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#about">关于柔术大战</a></li>
+          <li><a href="#events">赛事资讯</a></li>
+          <li><a href="#skills">技术训练</a></li>
+          <li><a href="#gear">装备评测</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资源</h4>
+        <ul>
+          <li><a href="#venues">场馆指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="mailto:hello@roushudazhan.example">hello@roushudazhan.example</a></li>
+          <li><span>合作与投稿欢迎来信</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 柔术大战 · 巴西柔术实战内容平台</span>
+      <span>内容仅供训练参考，请遵循场馆与教练指导</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast-wrap" id="toastWrap" aria-live="polite" aria-atomic="true"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"柔术大战",
+  "alternateName":"柔术大战 巴西柔术实战平台",
+  "url":"https://www.roushudazhan.example/",
+  "description":"柔术大战聚焦巴西柔术实战格斗，提供赛事资讯、技巧训练、装备评测与场馆指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"柔术大战",
+    "url":"https://www.roushudazhan.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.roushudazhan.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toastWrap = document.getElementById('toastWrap');
+  function toast(msg){
+    var el = document.createElement('div');
+    el.className = 'toast';
+    el.textContent = msg;
+    toastWrap.appendChild(el);
+    requestAnimationFrame(function(){ el.classList.add('show'); });
+    setTimeout(function(){
+      el.classList.remove('show');
+      setTimeout(function(){ if(el.parentNode) el.parentNode.removeChild(el); }, 300);
+    }, 2200);
+  }
+
+  // 搜索 + 标签筛选
+  var search = document.getElementById('eventSearch');
+  var filters = document.getElementById('eventFilters');
+  var grid = document.getElementById('eventGrid');
+  var empty = document.getElementById('eventEmpty');
+  var hint = document.getElementById('eventHint');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = (card.getAttribute('data-text') || '') + ' ' + card.textContent;
+      var okCat = (activeCat === 'all' || cat === activeCat);
+      var okText = (!q || text.toLowerCase().indexOf(q) !== -1);
+      var show = okCat && okText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.hidden = visible !== 0;
+    hint.textContent = '当前显示 ' + visible + ' / ' + cards.length + ' 条柔术大战资讯';
+  }
+
+  filters.addEventListener('click', function(e){
+    var btn = e.target.closest('.pill');
+    if(!btn) return;
+    Array.prototype.forEach.call(filters.querySelectorAll('.pill'), function(p){
+      p.classList.remove('active');
+    });
+    btn.classList.add('active');
+    activeCat = btn.getAttribute('data-cat');
+    applyFilter();
+  });
+  search.addEventListener('input', applyFilter);
+  applyFilter();
+
+  // 点赞 & 收藏
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      return;
+    }
+    var saveBtn = e.target.closest('.act.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏这条柔术大战资讯' : '已取消收藏');
+    }
+  });
+
+  // 订阅提示
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    toast('订阅成功，简报将发送至你的邮箱');
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
