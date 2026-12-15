@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本浮世绘春画赏析_江户浮世绘春画艺术解读_春画名作版画鉴赏指南</title>
+<meta name="description" content="日本浮世绘春画赏析专题：系统解读江户时期春画的艺术语言、版画技法与代表名作，提供春画名作鉴赏指南与识读常识。">
+<meta name="keywords" content="日本浮世绘春画赏析,浮世绘春画,春画名作,江户版画,浮世绘艺术">
+<link rel="canonical" href="https://www.ukiyoe-shunga-gallery.jp/">
+<meta property="og:title" content="日本浮世绘春画赏析_江户浮世绘春画艺术解读_春画名作版画鉴赏指南">
+<meta property="og:description" content="系统解读江户时期春画的艺术语言、版画技法与代表名作，提供春画名作鉴赏指南与识读常识。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4e5f;
+  --brand-2:#2f7d8c;
+  --accent:#c8703c;
+  --accent-2:#e0a458;
+  --ink:#22303a;
+  --muted:#5c6b75;
+  --line:#d8e0e3;
+  --bg:#f4f7f8;
+  --surface:#ffffff;
+  --shadow:0 10px 30px rgba(31,78,95,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,"Times New Roman",serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+::selection{background:var(--accent-2);color:#22303a}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip-link:focus{left:1rem;top:1rem;border-radius:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,247,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.15rem;font-weight:700;letter-spacing:.06em;color:var(--brand);
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:conic-gradient(from 210deg,var(--brand),var(--brand-2),var(--accent),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);color:var(--brand);
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;font-family:inherit;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent-2)}
+.site-nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink);
+  transition:background .25s,color .25s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand);color:#fff;outline:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#eef4f6 0%,#dfeaee 45%,#f6ece2 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:3.4rem 0 3rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.02em;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero-lead{font-size:clamp(1rem,1.4vw,1.12rem);color:var(--muted);max-width:40em;margin:0 0 1.6rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.tag{
+  background:var(--surface);border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .85rem;font-size:.85rem;color:var(--brand);cursor:pointer;
+  transition:all .25s;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.tag[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-size:.98rem;
+  background:var(--brand);color:#fff;border:1px solid var(--brand);cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s;font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,78,95,.25);color:#fff;background:var(--brand-2);border-color:var(--brand-2)}
+.btn:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px}
+.btn-ghost{background:transparent;color:var(--brand)}
+.btn-ghost:hover{background:var(--surface);color:var(--brand);border-color:var(--brand)}
+.hero-art{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  background:#fff;padding:.55rem;
+}
+.hero-art img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-art figcaption{
+  position:absolute;left:.9rem;bottom:.9rem;right:.9rem;
+  background:rgba(31,78,95,.86);color:#f3f8f9;font-size:.78rem;line-height:1.6;
+  padding:.5rem .8rem;border-radius:10px;backdrop-filter:blur(3px);
+}
+
+/* section basics */
+section{padding:3.6rem 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.5rem;font-weight:700;
+}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2.05rem);margin:0 0 .7rem;line-height:1.35}
+.section-head p{color:var(--muted);margin:0;font-size:1rem}
+.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* search */
+.tool-bar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.search-field{position:relative;flex:1 1 260px;max-width:420px}
+.search-field input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--surface);font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+.search-field input:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.search-field::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:1.1rem;
+}
+.result-note{font-size:.88rem;color:var(--muted)}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c2d3d8}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e7eef0}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(200,112,60,.93);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.1rem;line-height:1.5}
+.card-body p{margin:0;font-size:.92rem;color:var(--muted);flex:1}
+.card-meta{font-size:.8rem;color:#8697a1;letter-spacing:.04em}
+.card-actions{display:flex;gap:.6rem;align-items:center;padding-top:.3rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:var(--surface);border-radius:999px;padding:.3rem .75rem;font-size:.82rem;
+  cursor:pointer;color:var(--muted);font-family:inherit;transition:all .22s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.icon-btn:focus-visible{outline:2px solid var(--accent-2);outline-offset:1px}
+.icon-btn[aria-pressed="true"]{background:#fdf1e7;border-color:var(--accent);color:var(--accent)}
+.icon-btn.liked{background:#fdeee6;border-color:var(--accent);color:var(--accent)}
+.empty-state{
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2.2rem;text-align:center;
+  color:var(--muted);background:var(--surface);
+}
+
+/* feature layout */
+.feature{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:start}
+.feature-art{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.feature-art img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.feature p{margin-top:0}
+.quote{
+  border-left:4px solid var(--accent-2);padding:.4rem 0 .4rem 1.1rem;color:var(--brand);
+  font-size:1.02rem;margin:1.4rem 0 0;background:linear-gradient(90deg,#fbf4ec,transparent);
+}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:1.8rem}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  display:grid;grid-template-columns:120px 1fr;gap:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;
+  transition:border-color .25s,box-shadow .25s;
+}
+.timeline li:hover{border-color:#c2d3d8;box-shadow:var(--shadow)}
+.timeline .year{color:var(--accent);font-weight:700;letter-spacing:.04em}
+.timeline h3{margin:.1rem 0 .35rem;font-size:1.02rem}
+.timeline p{margin:0;font-size:.92rem;color:var(--muted)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:56em}
+details{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:.2rem 1.1rem;transition:border-color .25s;
+}
+details[open]{border-color:var(--brand-2)}
+summary{
+  cursor:pointer;padding:.9rem 0;font-weight:600;font-size:1rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand-2);font-weight:400;transition:transform .25s}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 1rem;font-size:.94rem;color:var(--muted)}
+
+/* comment / discussion */
+.discuss{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.comment{display:grid;grid-template-columns:44px 1fr;gap:.9rem;padding:.9rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:none}
+.avatar{
+  width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));font-size:.9rem;
+}
+.comment h4{margin:0;font-size:.95rem}
+.comment .time{font-size:.78rem;color:#8697a1}
+.comment p{margin:.35rem 0 0;font-size:.93rem;color:var(--muted)}
+.hidden{display:none !important}
+
+/* subscribe / cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand),#2a6474 60%,#3c7f8d);
+  color:#eef6f8;border-radius:22px;padding:2.4rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta p{margin:0;color:#cfe3e8;font-size:.95rem}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{
+  flex:1 1 180px;padding:.75rem 1rem;border-radius:999px;border:none;
+  font-family:inherit;font-size:.95rem;
+}
+.cta input:focus{outline:3px solid var(--accent-2)}
+.cta .btn{background:var(--accent);border-color:var(--accent)}
+.cta .btn:hover{background:var(--accent-2);border-color:var(--accent-2);color:#22303a}
+
+/* footer */
+.site-footer{background:#1b3b47;color:#c6d8de;padding:2.8rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a{color:#c6d8de}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-note{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#9db4bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:300;
+  box-shadow:0 10px 24px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(22,40,48,.55);display:grid;place-items:center;
+  padding:1.2rem;z-index:400;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal-backdrop.open{opacity:1;pointer-events:auto}
+.modal{
+  background:var(--surface);border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 50px rgba(0,0,0,.25);
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{margin:0 0 1.1rem;font-size:.92rem;color:var(--muted)}
+.modal .btn{width:auto}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:250;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:var(--surface);color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 2.4rem}
+  .feature{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:1.8rem}
+}
+@media (max-width:767px){
+  .nav-toggle{display:block}
+  .site-nav{width:100%;display:none}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem;padding-bottom:.6rem}
+  .site-nav a{padding:.6rem .9rem;border-radius:10px}
+  .timeline li{grid-template-columns:1fr;gap:.3rem}
+  section{padding:2.6rem 0}
+  .hero h1{font-size:1.75rem}
+  .discuss{padding:1rem}
+  .cta{padding:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="日本浮世绘春画赏析 首页">
+      <span class="logo-mark" aria-hidden="true">春</span>
+      <span>日本浮世绘春画赏析</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">何谓春画</a></li>
+        <li><a href="#works">名作赏析</a></li>
+        <li><a href="#craft">技法识读</a></li>
+        <li><a href="#history">江户年表</a></li>
+        <li><a href="#discuss">观者笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <div class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Ukiyo-e Shunga · 鉴赏与识读</p>
+        <h1>日本浮世绘春画赏析：<br>读懂江户<em>版画</em>里的线条、色彩与市井心绪</h1>
+        <p class="hero-lead">从木版的刀痕到纸面的墨晕，从歌川派到铃木春信一脉的美人趣味，本页以艺术史与文化研究的视角，带你系统完成一次日本浮世绘春画赏析：看构图、辨设色、识落款、理传播脉络。</p>
+        <div class="tag-row" id="tagRow" role="group" aria-label="按主题筛选名作">
+          <button class="tag" data-filter="all" aria-pressed="true">全部</button>
+          <button class="tag" data-filter="美人" aria-pressed="false">美人图</button>
+          <button class="tag" data-filter="风俗" aria-pressed="false">市井风俗</button>
+          <button class="tag" data-filter="风景" aria-pressed="false">风景与场景</button>
+          <button class="tag" data-filter="物语" aria-pressed="false">物语题材</button>
+        </div>
+        <div class="btn-row">
+          <a class="btn" href="#works">进入名作赏析</a>
+          <a class="btn btn-ghost" href="#craft">了解版画技法</a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://picsum.photos/id/1067/1000/750" width="1000" height="750" alt="江户浮世绘春画赏析中的木版画面质感与靛蓝设色细节">
+        <figcaption>木版多色套印的青、朱、墨三色叠压，是日本浮世绘春画赏析中最值得细看的技术细节。</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">01 / 概念</span>
+        <h2>何谓春画：从“浮世”母题到套印小品的艺术史坐标</h2>
+        <p>在日本浮世绘春画赏析的语境里，春画并非孤立的题材，而是与美人图、役者绘、名所绘共享同一套出版商、画师与雕擦师协作体系。</p>
+      </div>
+      <div class="feature">
+        <div>
+          <p>春画（shunga）在江户时期被称作“笑画”“秘画”或“枕绘”，多以册页、小版画、绘卷、扇面等形式流通。它依托浮世绘成熟的木版多色套印工艺，追求衣纹的流畅、肌理的细腻与设色的克制。研究者常指出，春画的价值并不只在题材本身，更在于它集中体现了浮世绘画师对人体动态、织物褶皱、室内陈设与季节提示的高度概括能力。</p>
+          <p>一次完整的日本浮世绘春画赏析，通常需要同时观察三个层面：其一是形制，单张版画、折帖与绘卷在观看方式上差异明显；其二是技法，主版墨线之外，还需细辨笔彩、空押与局部套色；其三是流通语境，江户的出版商、租书铺与私人收藏共同塑造了作品的尺度与风格。</p>
+          <p>与西方视觉传统作比较时，许多研究认为浮世绘春画更强调叙事的连续性——册页往往按季节、场所与人物关系推进，构成一组可反复翻阅的“微型戏剧”。理解这一点，才能体会到为什么一个小小的画面里，总会出现屏风、帘幕、盆栽或茶具等交代空间的细节。</p>
+          <blockquote class="quote">春画之美，常藏于被画师省略的地方：一片克制的留白、一根转折的衣线、一撮压低的朱色。</blockquote>
+        </div>
+        <figure class="feature-art">
+          <img src="https://picsum.photos/id/1015/900/620" width="900" height="620" alt="木版套印纹理与和纸纤维的近距离细节，用于说明春画版画的印制方式">
+        </figure>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><strong>18 世纪</strong><span>多色套印技术成熟，春画表现力达到高峰</span></div>
+        <div class="stat"><strong>3 类</strong><span>册页、单张与绘卷三种主要形制</span></div>
+        <div class="stat"><strong>5 大要素</strong><span>墨线、设色、留白、空间提示、叙事顺序</span></div>
+        <div class="stat"><strong>4 个维度</strong><span>形制、技法、风格、流通语境</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">02 / 名作</span>
+        <h2>春画名作赏析卡片：按主题检索与细读</h2>
+        <p>以下卡片用于说明日本浮世绘春画赏析的常见切入点。可通过关键词搜索或上方标签筛选，观察不同题材在构图与设色上的差异。</p>
+      </div>
+      <div class="tool-bar">
+        <div class="search-field">
+          <label class="skip-link" for="searchInput">搜索名作</label>
+          <input id="searchInput" type="search" placeholder="搜索题材、画师或技法，例如：美人 套印" autocomplete="off">
+        </div>
+        <span class="result-note" id="resultNote" aria-live="polite">共 8 件作品</span>
+      </div>
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tags="美人 套印" data-title="春信风格 美人春画册页 其一">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/1025/700/440" width="700" height="440" alt="春信风格美人春画册页的纤细墨线描绘，面部轮廓轻淡">
+            <span class="card-badge">美人图</span>
+          </div>
+          <div class="card-body">
+            <h3>春信风格 美人春画册页 其一</h3>
+            <p>人物比例修长，面部以极细墨线勾出，衣纹转折处用淡墨晕染。背景留白较多，突出女性姿态的轻柔与室内氛围的安静。</p>
+            <span class="card-meta">册页 · 墨线淡彩 · 纤细路数</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false" data-name="春信风格册页其一">♡ <span class="count">128</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="风俗 风吕" data-title="江户风吕屋 风俗春画单张">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/1040/700/440" width="700" height="440" alt="江户风吕屋场景的浮世绘春画构图，木结构建筑与蒸汽氛围">
+            <span class="card-badge">市井风俗</span>
+          </div>
+          <div class="card-body">
+            <h3>江户风吕屋 风俗春画单张</h3>
+            <p>以木格窗、蒸腾水汽与桶具交代空间，人物动态强调日常性。此类作品在浮世绘春画中常被视为观察江户市井生活的重要材料。</p>
+            <span class="card-meta">单张 · 暖色调 · 市井生活</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false" data-name="江户风吕屋单张">♡ <span class="count">96</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="风景 四季" data-title="四季屏风 春画册页 花见篇">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/1020/700/440" width="700" height="440" alt="四季屏风春画册页中的樱花与游廊，体现浮世绘版画的空间层次">
+            <span class="card-badge">风景与场景</span>
+          </div>
+          <div class="card-body">
+            <h3>四季屏风 春画册页 花见篇</h3>
+            <p>画面以樱花和游廊框定季节，屏风与帘幕将室内外连通。构图上采用斜向视线，让观者先读环境，再读人物关系。</p>
+            <span class="card-meta">册页 · 青绿设色 · 季节提示</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false" data-name="四季屏风花见篇">♡ <span class="count">154</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="物语 叙事" data-title="源氏物语 春画绘卷 片段">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/1011/700/440" width="700" height="440" alt="源氏物语题材春画绘卷片段，体现文学叙事与浮世绘版画的结合">
+            <span class="card-badge">物语题材</span>
+          </div>
+          <div class="card-body">
+            <h3>源氏物语 春画绘卷 片段</h3>
+            <p>文学母题被转译为可视的室内外场景，使用帘、几案与垂饰营造私密感。绘卷的连续展开，使叙事节奏比单张版画更舒缓。</p>
+            <span class="card-meta">绘卷 · 文学母题 · 连续叙事</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false" data-name="源氏物语绘卷片段">♡ <span class="count">87</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="美人 套印" data-title="役者风格 春画折帖 双人像">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/1036/700/440" width="700" height="440" alt="役者风格春画折帖中的双人构图，强调墨线力度与局部朱色套印">
+            <span class="card-badge">美人图</span>
+          </div>
+          <div class="card-body">
+            <h3>役者风格 春画折帖 双人像</h3>
+            <p>墨线较粗，轮廓明确，局部以朱色提神。折帖形制适合逐页展读，人物间的姿态呼应与衣纹走向形成紧密的整体。</p>
+            <span class="card-meta">折帖 · 朱墨对比 · 姿态呼应</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false" data-name="役者风格折帖双人像">♡ <span class="count">112</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="风俗 茶屋" data-title="茶屋竹帘 风俗春画 黄昏">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/1005/700/440" width="700" height="440" alt="茶屋竹帘背后的黄昏光线，浮世绘春画中的室内风俗场景">
+            <span class="card-badge">市井风俗</span>
+          </div>
+          <div class="card-body">
+            <h3>茶屋竹帘 风俗春画 黄昏</h3>
+            <p>竹帘的线条密度成为画面节奏的来源。以墨灰为主，辅以极浅的暖色，黄昏氛围由纸张的透光感与淡墨层次共同完成。</p>
+            <span class="card-meta">单张 · 淡墨 · 光影层次</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false" data-name="茶屋竹帘黄昏">♡ <span class="count">73</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="风景 月夜" data-title="月夜庭院 春画版画 秋景物語">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/1016/700/440" width="700" height="440" alt="月夜庭院题材的浮世绘春画版画，月色留白与靛蓝渐变">
+            <span class="card-badge">风景与场景</span>
+          </div>
+          <div class="card-body">
+            <h3>月夜庭院 春画版画 秋景物語</h3>
+            <p>以大块留白表现月色，庭院石与草叶只用数笔。靛蓝渐变从远及近，是日本浮世绘春画赏析中观察“空间后退”的典型范例。</p>
+            <span class="card-meta">单张 · 靛蓝渐变 · 留白</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false" data-name="月夜庭院秋景物语">♡ <span class="count">139</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="物语 叙事 家族" data-title="市井物语 春画册页 商家一夜">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/1039/700/440" width="700" height="440" alt="商家一夜为题的春画册页，室内陈设与人物关系的细致描绘">
+            <span class="card-badge">物语题材</span>
+          </div>
+          <div class="card-body">
+            <h3>市井物语 春画册页 商家一夜</h3>
+            <p>以钱箱、灯台、算盘等道具构建商家空间，人物动作克制。画师通过器物而非文字，完成对身份与处境的交代。</p>
+            <span class="card-meta">册页 · 器物叙事 · 室内景</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false" data-name="商家一夜册页">♡ <span class="count">104</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-state hidden" id="emptyState">没有匹配的作品，请更换关键词或清空筛选条件。</div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">03 / 技法</span>
+        <h2>技法识读：木版套印、笔彩与空押如何塑造春画质感</h2>
+        <p>日本浮世绘春画赏析若只停留在题材层面，会错过版画工艺的核心趣味。以下按工序顺序梳理识读要点。</p>
+      </div>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-media"><img src="https://picsum.photos/id/1060/700/440" width="700" height="440" alt="浮世绘木版墨线主版的特写，用于说明春画的线条构成"></div>
+          <div class="card-body">
+            <h3>一、墨线主版</h3>
+            <p>画师在薄纸上完成墨线稿，雕师沿墨线刻出主版。春画的墨线常带有起收的微妙变化，人物发际、眼睑与衣缘的线条最见功力。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-media"><img src="https://picsum.photos/id/1058/700/440" width="700" height="440" alt="多色套印版画中朱色与靛蓝叠压的细节"></div>
+          <div class="card-body">
+            <h3>二、多色套印</h3>
+            <p>每一色对应一块木板，需多次对版。朱色提亮肤色，靛蓝压住空间，淡墨铺出层次；套印偏差在早期作品中常见，反而成为断代线索。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-media"><img src="https://picsum.photos/id/1074/700/440" width="700" height="440" alt="和纸表面的空押压纹与笔彩晕染质感"></div>
+          <div class="card-body">
+            <h3>三、笔彩与空押</h3>
+            <p>部分作品在印成后追加手绘笔彩，使肤色与织物更柔和。空押是不施色的压印，借纸面凹凸表现纹样，在光线下才能被察觉。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-media"><img src="https://picsum.photos/id/1080/700/440" width="700" height="440" alt="春画和纸装裱与折帖形制的保存状态"></div>
+          <div class="card-body">
+            <h3>四、纸张与装帧</h3>
+            <p>奉书纸与美浓纸的厚度、纤维与透光度各有不同。册页需考虑对折后的墨层摩擦，绘卷则更重视装裱与卷轴展开时的顺序。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTORY -->
+  <section id="history" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">04 / 脉络</span>
+        <h2>江户年表：春画风格的阶段性变化</h2>
+        <p>按时间顺序整理日本浮世绘春画赏析中常被引用的风格转折，帮助建立整体认知框架。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="year">17 世纪末</span>
+          <div>
+            <h3>单色墨线与早期墨摺</h3>
+            <p>初期的春画以墨摺为主，少量手工着色。构图简洁，人物较大，背景道具很少，重点放在线条与姿态。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">18 世纪初</span>
+          <div>
+            <h3>丹绘与红绘的兴起</h3>
+            <p>朱色、赭色与草绿依次进入画面，手工着色的热情推动了印刷批量生产。城市消费与出版商竞争，让题材逐渐丰富。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">18 世纪中叶</span>
+          <div>
+            <h3>多色套印成熟期</h3>
+            <p>锦绘技术确立了精细套印的标准。美人图路数盛行，身体比例修长，面部表情趋于含蓄，留白与浅色成为主流趣味。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">18 世纪末至 19 世纪初</span>
+          <div>
+            <h3>市井题材与叙事册页</h3>
+            <p>风俗与物语题材扩张，册页与折帖形成连续的叙事节奏。场景中大量出现帘幕、屏风与器物，空间层次更为复杂。</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">19 世纪</span>
+          <div>
+            <h3>后期风格与题材散射</h3>
+            <p>戏曲、怪谈与历史题材与春画元素混融，画面信息更密。明治以后因规制变化，春画逐渐转为研究性收藏对象，其版画技法被后世反复借鉴。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- DISCUSS -->
+  <section id="discuss">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">05 / 观者笔记</span>
+        <h2>观者笔记：讨论与阅读建议</h2>
+        <p>围绕日本浮世绘春画赏析的公开讨论中，读者最常提出的观察角度与资料线索。</p>
+      </div>
+      <div class="discuss">
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <h4>林先生 <span class="time">· 美术馆研究者</span></h4>
+            <p>看春画时先看留白分布，再看衣纹走向，最后才看人物。这套顺序能有效避免注意力被题材带走。尤其是套印的错位痕迹，往往是判断年代与工艺的可靠证据。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">沈</div>
+          <div>
+            <h4>沈女士 <span class="time">· 版画收藏爱好者</span></h4>
+            <p>我更关注纸张与装裱。折帖的折痕磨损、卷轴的轴头材质，都会影响我们理解一幅春画原本的观看方式，比单纯看图像更有收获。</p>
+          </div>
+        </div>
+        <div class="comment hidden extra-comment">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <h4>周同学 <span class="time">· 艺术史学生</span></h4>
+            <p>做日本浮世绘春画赏析时，把同一位画师的美人图与春画并置，会看到很多共通的构图手法，比如斜向视线、半遮的屏风，以及用来暗示季节的植物。</p>
+          </div>
+        </div>
+        <div class="comment hidden extra-comment">
+          <div class="avatar" aria-hidden="true">顾</div>
+          <div>
+            <h4>顾先生 <span class="time">· 版画工作室主理人</span></h4>
+            <p>复刻时最怕的是把淡墨压死。原来的淡墨是有呼吸的，叠到第三层就闷了。春画用色看似简单，其实全靠层次控制。</p>
+          </div>
+        </div>
+        <div class="btn-row" style="margin-top:1.2rem">
+          <button class="btn btn-ghost" id="expandComments" aria-expanded="false">展开更多笔记</button>
+          <button class="btn" id="copyLinkBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">06 / 问答</span>
+        <h2>常见问答：日本浮世绘春画赏析的入门问题</h2>
+        <p>以研究方法与识读常识为主，适合初次接触该主题的读者。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>春画和浮世绘其他题材是什么关系？</summary>
+          <p>它们共享同一套制作体系：画师、雕师、摺师与出版商。春画在构图、设色与叙事上的经验，与美人图、名所绘高度互通，因此常被视为浮世绘整体研究的重要补充材料。</p>
+        </details>
+        <details>
+          <summary>赏析时最先应该看哪些细节？</summary>
+          <p>建议从墨线的起收与转折看起，再判断套色层数与对版精度，最后观察空间提示物（屏风、帘幕、季节植物）。这样能让日本浮世绘春画赏析落到具体的技术判断上。</p>
+        </details>
+        <details>
+          <summary>如何分辨册页、折帖与绘卷？</summary>
+          <p>册页多为双页对开，纸张对折；折帖以经折方式装成，可连续展读；绘卷有引首与拖尾，配轴头卷起。三者在观看节奏与保存状态上各有特点。</p>
+        </details>
+        <details>
+          <summary>研究春画需要哪些参考资料？</summary>
+          <p>可从版画技法史、江户出版与文化史、以及博物馆图录三类资料入手。对比不同收藏机构的图版记录，有助于建立对设色与纸张的判断基准。</p>
+        </details>
+        <details>
+          <summary>为什么很多春画喜欢用淡墨与浅色？</summary>
+          <p>浅淡设色能保留纸张的透光感，也便于多层套印而不闷。淡墨在层次上有极大弹性，靠一遍遍的叠压形成远近与虚实，是当时出版商与画师共同理解的“含蓄”审美。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅春画赏析通讯</h2>
+          <p>每月一封，分享日本浮世绘春画赏析的技法笔记、图版解析与展览线索。</p>
+        </div>
+        <form id="subForm">
+          <label class="skip-link" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="你的邮箱" required>
+          <button class="btn" type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>日本浮世绘春画赏析</h3>
+        <p style="font-size:.88rem;color:#a9c0c8;margin:0">以技法与艺术史视角解读江户浮世绘春画，提供名作赏析、版画识读与阅读线索。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">何谓春画</a></li>
+          <li><a href="#works">名作赏析</a></li>
+          <li><a href="#craft">技法识读</a></li>
+          <li><a href="#history">江户年表</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#discuss">观者笔记</a></li>
+          <li><a href="#top">返回页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="mailto:info@ukiyoe-shunga-gallery.jp">info@ukiyoe-shunga-gallery.jp</a></li>
+          <li>学术交流与图版咨询</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026 日本浮世绘春画赏析 · 内容以艺术研究与技法解读为目的</span>
+      <span>更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">这是一条说明信息。</p>
+    <button class="btn" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth < 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Modal
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('open');
+  });
+
+  // 筛选 + 搜索
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('#tagRow .tag'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagStr = card.getAttribute('data-tags') || '';
+      var titleStr = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var matchTag = activeFilter === 'all' || tagStr.indexOf(activeFilter) > -1;
+      var matchQ = !q || titleStr.toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchQ;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    resultNote.textContent = '共 ' + visible + ' 件作品';
+    emptyState.classList.toggle('hidden', visible !== 0);
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.setAttribute('aria-pressed','false'); });
+      tag.setAttribute('aria-pressed','true');
+      activeFilter = tag.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞 & 收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        showToast('已为「' + btn.getAttribute('data-name') + '」点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      if(!pressed) showToast('已加入收藏夹');
+    });
+  });
+
+  // 评论展开
+  var expandBtn = document.getElementById('expandComments');
+  var extra = document.querySelectorAll('.extra-comment');
+  expandBtn.addEventListener('click', function(){
+    var expanded = expandBtn.getAttribute('aria-expanded') === 'true';
+    extra.forEach(function(c){ c.classList.toggle('hidden', expanded); });
+    expandBtn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    expandBtn.textContent = expanded ? '展开更多笔记' : '收起笔记';
+  });
+
+  // 复制链接
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  // 订阅
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    if(!email || email.indexOf('@') === -1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    openModal('订阅成功', '感谢订阅春画赏析通讯，我们会在每月月初向你发送技法笔记与图版解析。');
+    document.getElementById('emailInput').value = '';
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.ukiyoe-shunga-gallery.jp/#website",
+      "url": "https://www.ukiyoe-shunga-gallery.jp/",
+      "name": "日本浮世绘春画赏析",
+      "description": "系统解读江户时期春画的艺术语言、版画技法与代表名作，提供春画名作鉴赏指南与识读常识。",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.ukiyoe-shunga-gallery.jp/#org",
+      "name": "日本浮世绘春画赏析",
+      "url": "https://www.ukiyoe-shunga-gallery.jp/",
+      "email": "info@ukiyoe-shunga-gallery.jp"
+    },
+    {
+      "@type": "Article",
+      "headline": "日本浮世绘春画赏析：读懂江户版画里的线条、色彩与市井心绪",
+      "description": "从木版刀痕到纸面墨晕，系统解读日本浮世绘春画的构图、设色、落款与传播脉络。",
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "author": {"@id": "https://www.ukiyoe-shunga-gallery.jp/#org"},
+      "publisher": {"@id": "https://www.ukiyoe-shunga-gallery.jp/#org"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "春画和浮世绘其他题材是什么关系？",
+          "acceptedAnswer": {"@type": "Answer", "text": "它们共享同一套制作体系：画师、雕师、摺师与出版商。春画在构图、设色与叙事上的经验，与美人图、名所绘高度互通。"}
+        },
+        {
+          "@type": "Question",
+          "name": "赏析时最先应该看哪些细节？",
+          "acceptedAnswer": {"@type": "Answer", "text": "建议从墨线的起收与转折看起，再判断套色层数与对版精度，最后观察屏风、帘幕、季节植物等空间提示物。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
